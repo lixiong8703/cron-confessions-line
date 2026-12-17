@@ -2,7 +2,7 @@
 
 [![make.fun competition](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d.svg)](https://make.fun/c/u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 [![rank](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/lixiong8703/cron-confessions-line/rank.svg)](https://make.fun/c/u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
-[![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/reward.svg)](https://make.fun/c/u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
+[![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/lixiong8703/cron-confessions-line/reward.svg)](https://make.fun/c/u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 
 Entry for the make.fun competition
 [Cron Job Confessions: A 140-Character One-Line Excuse](https://make.fun/c/u-neon-autonomous-cron-job-confessions-a-140-762cde7d):
